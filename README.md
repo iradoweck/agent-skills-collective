@@ -1,3 +1,3 @@
-# agent-skill-collective
+# agent-skills-collective
 
-Downstream repository curated via antigravity-awesome-skills (Repo Y).
+Downstream repository curated via Repo Y (antigravity-awesome-skills).
